@@ -13,7 +13,26 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 28 Nov 2026 01:02:41 -0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 01:00:15 -0000</lastBuildDate>
+  <item>
+    <title>BidClub 11月29日 · 0期</title>
+    <guid isPermaLink="false">bidclub-2026-11-29-bidclub-2026-11-29.mp3</guid>
+    <pubDate>Sun, 29 Nov 2026 01:00:00 -0000</pubDate>
+    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-29/bidclub-2026-11-29.mp3" length="75769" type="audio/mpeg"/>
+    <itunes:duration>9</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <description><![CDATA[BidClub 每日播客 2026-11-29，共 0 期。
+
+
+章节：
+0:00:00 开场]]></description>
+    <itunes:summary><![CDATA[BidClub 每日播客 2026-11-29，共 0 期。
+
+
+章节：
+0:00:00 开场]]></itunes:summary>
+  </item>
   <item>
     <title>BidClub 11月28日 · 2期</title>
     <guid isPermaLink="false">bidclub-2026-11-28-bidclub-2026-11-28.mp3</guid>
