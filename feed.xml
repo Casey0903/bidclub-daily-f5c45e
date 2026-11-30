@@ -13,7 +13,38 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sun, 29 Nov 2026 01:00:15 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 01:06:56 -0000</lastBuildDate>
+  <item>
+    <title>BidClub 11月30日 · 2期</title>
+    <guid isPermaLink="false">bidclub-2026-11-30-bidclub-2026-11-30.mp3</guid>
+    <pubDate>Mon, 30 Nov 2026 01:00:00 -0000</pubDate>
+    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-30/bidclub-2026-11-30.mp3" length="59625134" type="audio/mpeg"/>
+    <itunes:duration>7445</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <description><![CDATA[BidClub 每日播客 2026-11-30，共 2 期。
+🎧听原文｜David Senra：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing
+📖读摘要｜晚点聊 LateTalk：191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
+
+章节：
+0:00:00 开场
+0:00:19 第一部分 · 简洁版摘要
+0:07:47 第二部分 · 详细版 1：David Senra
+0:23:59 第二部分 · 详细版 2：晚点聊 LateTalk
+0:55:45 第三部分 · 原文：David Senra
+0:55:58 原文：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing]]></description>
+    <itunes:summary><![CDATA[BidClub 每日播客 2026-11-30，共 2 期。
+🎧听原文｜David Senra：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing
+📖读摘要｜晚点聊 LateTalk：191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
+
+章节：
+0:00:00 开场
+0:00:19 第一部分 · 简洁版摘要
+0:07:47 第二部分 · 详细版 1：David Senra
+0:23:59 第二部分 · 详细版 2：晚点聊 LateTalk
+0:55:45 第三部分 · 原文：David Senra
+0:55:58 原文：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing]]></itunes:summary>
+  </item>
   <item>
     <title>BidClub 11月29日 · 0期</title>
     <guid isPermaLink="false">bidclub-2026-11-29-bidclub-2026-11-29.mp3</guid>
