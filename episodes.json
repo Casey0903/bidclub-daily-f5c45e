@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "guid": "bidclub-2026-11-14-bidclub-2026-11-14.mp3",
-  "title": "BidClub 11月14日 · 4期",
-  "size": 82952620,
-  "duration": 13811.190544,
-  "description": "BidClub 每日播客 2026-11-14，共 4 期。\n🎧听原文｜硅谷坐标 Silicon Valley Vector：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期\n🎧听原文｜TBPN：《黄仁勋离任或将永远改变AI行业》— Dylan Patel\n📖读摘要｜晚点聊 LateTalk：187: 对话LiberAI刘松铭：Astra来袭，00后物理AI创始人看到的胜率\n📖读摘要｜Sharp Tech：Jensen Huang之后的Nvidia：AI、芯片禁令与华盛顿 | Ben Thompson《Sharp Tech》\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:14:45 第二部分 · 详细版 1：硅谷坐标 Silicon Valley Vector\n0:44:12 第二部分 · 详细版 2：TBPN\n0:51:58 第二部分 · 详细版 3：晚点聊 LateTalk\n1:23:04 第二部分 · 详细版 4：Sharp Tech\n1:47:26 第三部分 · 原文：硅谷坐标 Silicon Valley Vector\n1:47:43 原文：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期\n3:18:51 第三部分 · 原文：TBPN\n3:19:03 原文：《黄仁勋离任或将永远改变AI行业》— Dylan Patel",
-  "pub_ts": 1794618000.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-14/bidclub-2026-11-14.mp3"
- },
- {
   "date": "2026-11-15",
   "guid": "bidclub-2026-11-15-bidclub-2026-11-15.mp3",
   "title": "BidClub 11月15日 · 3期",
@@ -138,5 +128,15 @@
   "description": "BidClub 每日播客 2026-11-30，共 2 期。\n🎧听原文｜David Senra：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing\n📖读摘要｜晚点聊 LateTalk：191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:07:47 第二部分 · 详细版 1：David Senra\n0:23:59 第二部分 · 详细版 2：晚点聊 LateTalk\n0:55:45 第三部分 · 原文：David Senra\n0:55:58 原文：向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing",
   "pub_ts": 1796000400.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-30/bidclub-2026-11-30.mp3"
+ },
+ {
+  "date": "2026-12-01",
+  "guid": "bidclub-2026-12-01-bidclub-2026-12-01.mp3",
+  "title": "BidClub 12月1日 · 1期",
+  "size": 6922265,
+  "duration": 864.168027,
+  "description": "BidClub 每日播客 2026-12-01，共 1 期。\n📖读摘要｜The a16z Show：OpenAI、Anthropic 与打造持久优势的竞赛\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:03:10 第二部分 · 详细版 1：The a16z Show",
+  "pub_ts": 1796086800.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-01/bidclub-2026-12-01.mp3"
  }
 ]

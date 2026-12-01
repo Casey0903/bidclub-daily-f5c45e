@@ -13,7 +13,30 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 30 Nov 2026 01:06:56 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 01:01:37 -0000</lastBuildDate>
+  <item>
+    <title>BidClub 12月1日 · 1期</title>
+    <guid isPermaLink="false">bidclub-2026-12-01-bidclub-2026-12-01.mp3</guid>
+    <pubDate>Tue, 01 Dec 2026 01:00:00 -0000</pubDate>
+    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-01/bidclub-2026-12-01.mp3" length="6922265" type="audio/mpeg"/>
+    <itunes:duration>864</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <description><![CDATA[BidClub 每日播客 2026-12-01，共 1 期。
+📖读摘要｜The a16z Show：OpenAI、Anthropic 与打造持久优势的竞赛
+
+章节：
+0:00:00 开场
+0:00:16 第一部分 · 简洁版摘要
+0:03:10 第二部分 · 详细版 1：The a16z Show]]></description>
+    <itunes:summary><![CDATA[BidClub 每日播客 2026-12-01，共 1 期。
+📖读摘要｜The a16z Show：OpenAI、Anthropic 与打造持久优势的竞赛
+
+章节：
+0:00:00 开场
+0:00:16 第一部分 · 简洁版摘要
+0:03:10 第二部分 · 详细版 1：The a16z Show]]></itunes:summary>
+  </item>
   <item>
     <title>BidClub 11月30日 · 2期</title>
     <guid isPermaLink="false">bidclub-2026-11-30-bidclub-2026-11-30.mp3</guid>
@@ -444,49 +467,6 @@
 0:45:43 第二部分 · 详细版 3：Biotech Hangout
 1:00:12 第三部分 · 原文：20VC
 1:00:31 原文：20VC：挑战 NVIDIA：Fractile CEO 谈芯片的未来｜资本开支到底哪里被看错了｜Walter Goodwin 谈新云的赢家与输家]]></itunes:summary>
-  </item>
-  <item>
-    <title>BidClub 11月14日 · 4期</title>
-    <guid isPermaLink="false">bidclub-2026-11-14-bidclub-2026-11-14.mp3</guid>
-    <pubDate>Sat, 14 Nov 2026 01:00:00 -0000</pubDate>
-    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-14/bidclub-2026-11-14.mp3" length="82952620" type="audio/mpeg"/>
-    <itunes:duration>13811</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <description><![CDATA[BidClub 每日播客 2026-11-14，共 4 期。
-🎧听原文｜硅谷坐标 Silicon Valley Vector：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期
-🎧听原文｜TBPN：《黄仁勋离任或将永远改变AI行业》— Dylan Patel
-📖读摘要｜晚点聊 LateTalk：187: 对话LiberAI刘松铭：Astra来袭，00后物理AI创始人看到的胜率
-📖读摘要｜Sharp Tech：Jensen Huang之后的Nvidia：AI、芯片禁令与华盛顿 | Ben Thompson《Sharp Tech》
-
-章节：
-0:00:00 开场
-0:00:19 第一部分 · 简洁版摘要
-0:14:45 第二部分 · 详细版 1：硅谷坐标 Silicon Valley Vector
-0:44:12 第二部分 · 详细版 2：TBPN
-0:51:58 第二部分 · 详细版 3：晚点聊 LateTalk
-1:23:04 第二部分 · 详细版 4：Sharp Tech
-1:47:26 第三部分 · 原文：硅谷坐标 Silicon Valley Vector
-1:47:43 原文：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期
-3:18:51 第三部分 · 原文：TBPN
-3:19:03 原文：《黄仁勋离任或将永远改变AI行业》— Dylan Patel]]></description>
-    <itunes:summary><![CDATA[BidClub 每日播客 2026-11-14，共 4 期。
-🎧听原文｜硅谷坐标 Silicon Valley Vector：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期
-🎧听原文｜TBPN：《黄仁勋离任或将永远改变AI行业》— Dylan Patel
-📖读摘要｜晚点聊 LateTalk：187: 对话LiberAI刘松铭：Astra来袭，00后物理AI创始人看到的胜率
-📖读摘要｜Sharp Tech：Jensen Huang之后的Nvidia：AI、芯片禁令与华盛顿 | Ben Thompson《Sharp Tech》
-
-章节：
-0:00:00 开场
-0:00:19 第一部分 · 简洁版摘要
-0:14:45 第二部分 · 详细版 1：硅谷坐标 Silicon Valley Vector
-0:44:12 第二部分 · 详细版 2：TBPN
-0:51:58 第二部分 · 详细版 3：晚点聊 LateTalk
-1:23:04 第二部分 · 详细版 4：Sharp Tech
-1:47:26 第三部分 · 原文：硅谷坐标 Silicon Valley Vector
-1:47:43 原文：硅谷坐标 × 周默：深度拆解科技巨头 Q3 财报｜AI 投资进入验证期
-3:18:51 第三部分 · 原文：TBPN
-3:19:03 原文：《黄仁勋离任或将永远改变AI行业》— Dylan Patel]]></itunes:summary>
   </item>
 </channel>
 </rss>
