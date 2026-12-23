@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "guid": "bidclub-2026-11-16-bidclub-2026-11-16.mp3",
-  "title": "BidClub 11月16日 · 1期",
-  "size": 50780748,
-  "duration": 6340.974354,
-  "description": "BidClub 每日播客 2026-11-16，共 1 期。\n🎧听原文｜晚点聊 LateTalk：188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:04:29 第二部分 · 详细版 1：晚点聊 LateTalk\n0:29:10 第三部分 · 原文：晚点聊 LateTalk\n0:29:26 原文：188: 黄仁勋闪电离职之后：英伟达、AI 基建、中美竞争和算力江湖",
-  "pub_ts": 1794790800.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-16/bidclub-2026-11-16.mp3"
- },
- {
   "date": "2026-11-18",
   "guid": "bidclub-2026-11-18-bidclub-2026-11-18.mp3",
   "title": "BidClub 11月18日 · 6期",
@@ -138,5 +128,15 @@
   "description": "BidClub 每日播客 2026-12-22，共 2 期。\n📖读摘要｜张小珺Jùn｜商业访谈录：161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来\n📖读摘要｜Sourcery：走进Neuralink：记录Elon Musk脑植入公司2年｜Ashlee Vance\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:08:18 第二部分 · 详细版 1：张小珺Jùn｜商业访谈录\n1:22:32 第二部分 · 详细版 2：Sourcery",
   "pub_ts": 1797901200.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-22/bidclub-2026-12-22.mp3"
+ },
+ {
+  "date": "2026-12-23",
+  "guid": "bidclub-2026-12-23-bidclub-2026-12-23.mp3",
+  "title": "BidClub 12月23日 · 4期",
+  "size": 55914899,
+  "duration": 6982.076576,
+  "description": "BidClub 每日播客 2026-12-23，共 4 期。\n🎧听原文｜No Priors：与 Jensen Huang 对话：以行动重建信任\n📖读摘要｜Dwarkesh Podcast：大型实验室即将吞并机器人领域吗？– Sergey Levine\n📖读摘要｜Empire：2027年预测：2.5万美元比特币、50万亿美元永续合约、银行遭黑客攻击与数十亿美元AI基金\n📖读摘要｜高能量：Vol.143｜线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己 ｜串台「高能量」\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:13:56 第二部分 · 详细版 1：No Priors\n0:22:13 第二部分 · 详细版 2：Dwarkesh Podcast\n0:37:36 第二部分 · 详细版 3：Empire\n1:03:02 第二部分 · 详细版 4：高能量\n1:16:53 第三部分 · 原文：No Priors\n1:17:04 原文：与 Jensen Huang 对话：以行动重建信任",
+  "pub_ts": 1797987600.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-23/bidclub-2026-12-23.mp3"
  }
 ]
