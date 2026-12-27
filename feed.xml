@@ -13,7 +13,34 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Sat, 26 Dec 2026 01:03:34 -0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:07:51 -0000</lastBuildDate>
+  <item>
+    <title>BidClub 12月27日 · 1期</title>
+    <guid isPermaLink="false">bidclub-2026-12-27-bidclub-2026-12-27.mp3</guid>
+    <pubDate>Sun, 27 Dec 2026 01:00:00 -0000</pubDate>
+    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-27/bidclub-2026-12-27.mp3" length="95790768" type="audio/mpeg"/>
+    <itunes:duration>11961</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <description><![CDATA[BidClub 每日播客 2026-12-27，共 1 期。
+🎧听原文｜屠龙之术：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台
+
+章节：
+0:00:00 开场
+0:00:19 第一部分 · 简洁版摘要
+0:05:11 第二部分 · 详细版 1：屠龙之术
+0:53:16 第三部分 · 原文：屠龙之术
+0:53:32 原文：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台]]></description>
+    <itunes:summary><![CDATA[BidClub 每日播客 2026-12-27，共 1 期。
+🎧听原文｜屠龙之术：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台
+
+章节：
+0:00:00 开场
+0:00:19 第一部分 · 简洁版摘要
+0:05:11 第二部分 · 详细版 1：屠龙之术
+0:53:16 第三部分 · 原文：屠龙之术
+0:53:32 原文：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台]]></itunes:summary>
+  </item>
   <item>
     <title>BidClub 12月26日 · 1期</title>
     <guid isPermaLink="false">bidclub-2026-12-26-bidclub-2026-12-26.mp3</guid>
@@ -372,49 +399,6 @@
 0:00:00 开场
 0:00:16 第一部分 · 简洁版摘要
 0:04:14 第二部分 · 详细版 1：硅谷101]]></itunes:summary>
-  </item>
-  <item>
-    <title>BidClub 11月22日 · 5期</title>
-    <guid isPermaLink="false">bidclub-2026-11-22-bidclub-2026-11-22.mp3</guid>
-    <pubDate>Sun, 22 Nov 2026 01:00:00 -0000</pubDate>
-    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-22/bidclub-2026-11-22.mp3" length="81351300" type="audio/mpeg"/>
-    <itunes:duration>10158</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <description><![CDATA[BidClub 每日播客 2026-11-22，共 5 期。
-🎧听原文｜20VC：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状
-📖读摘要｜Sourcery：Cerebras CEO：IPO财富真相——“我们创造了1,000位百万富翁”
-📖读摘要｜Moonshots：Steve Jurvetson：将奇点推向IPO、VC拒绝过的SpaceX押注，以及旅行者号的1光日 | EP #314
-📖读摘要｜Sourcery：Anthropic历史性IPO估值达2万亿美元 | Altimeter的AI四季
-📖读摘要｜Sourcery：“这下彻底完了？”Emmett Shear、Byron Deeter、Brendan Foody、Alex Heath、Nico Rosberg
-
-章节：
-0:00:00 开场
-0:00:19 第一部分 · 简洁版摘要
-0:18:08 第二部分 · 详细版 1：20VC
-0:37:15 第二部分 · 详细版 2：Sourcery
-0:42:58 第二部分 · 详细版 3：Moonshots
-1:13:40 第二部分 · 详细版 4：Sourcery
-1:25:15 第二部分 · 详细版 5：Sourcery
-1:36:11 第三部分 · 原文：20VC
-1:36:27 原文：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状]]></description>
-    <itunes:summary><![CDATA[BidClub 每日播客 2026-11-22，共 5 期。
-🎧听原文｜20VC：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状
-📖读摘要｜Sourcery：Cerebras CEO：IPO财富真相——“我们创造了1,000位百万富翁”
-📖读摘要｜Moonshots：Steve Jurvetson：将奇点推向IPO、VC拒绝过的SpaceX押注，以及旅行者号的1光日 | EP #314
-📖读摘要｜Sourcery：Anthropic历史性IPO估值达2万亿美元 | Altimeter的AI四季
-📖读摘要｜Sourcery：“这下彻底完了？”Emmett Shear、Byron Deeter、Brendan Foody、Alex Heath、Nico Rosberg
-
-章节：
-0:00:00 开场
-0:00:19 第一部分 · 简洁版摘要
-0:18:08 第二部分 · 详细版 1：20VC
-0:37:15 第二部分 · 详细版 2：Sourcery
-0:42:58 第二部分 · 详细版 3：Moonshots
-1:13:40 第二部分 · 详细版 4：Sourcery
-1:25:15 第二部分 · 详细版 5：Sourcery
-1:36:11 第三部分 · 原文：20VC
-1:36:27 原文：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状]]></itunes:summary>
   </item>
 </channel>
 </rss>

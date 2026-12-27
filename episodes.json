@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "guid": "bidclub-2026-11-22-bidclub-2026-11-22.mp3",
-  "title": "BidClub 11月22日 · 5期",
-  "size": 81351300,
-  "duration": 10158.429478,
-  "description": "BidClub 每日播客 2026-11-22，共 5 期。\n🎧听原文｜20VC：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状\n📖读摘要｜Sourcery：Cerebras CEO：IPO财富真相——“我们创造了1,000位百万富翁”\n📖读摘要｜Moonshots：Steve Jurvetson：将奇点推向IPO、VC拒绝过的SpaceX押注，以及旅行者号的1光日 | EP #314\n📖读摘要｜Sourcery：Anthropic历史性IPO估值达2万亿美元 | Altimeter的AI四季\n📖读摘要｜Sourcery：“这下彻底完了？”Emmett Shear、Byron Deeter、Brendan Foody、Alex Heath、Nico Rosberg\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:18:08 第二部分 · 详细版 1：20VC\n0:37:15 第二部分 · 详细版 2：Sourcery\n0:42:58 第二部分 · 详细版 3：Moonshots\n1:13:40 第二部分 · 详细版 4：Sourcery\n1:25:15 第二部分 · 详细版 5：Sourcery\n1:36:11 第三部分 · 原文：20VC\n1:36:27 原文：为什么新型云厂商是门好生意，以及与 Ornn 联合创始人 Kush Bavaria 探讨算力现状",
-  "pub_ts": 1795309200.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-22/bidclub-2026-11-22.mp3"
- },
- {
   "date": "2026-11-23",
   "guid": "bidclub-2026-11-23-bidclub-2026-11-23.mp3",
   "title": "BidClub 11月23日 · 1期",
@@ -138,5 +128,15 @@
   "description": "BidClub 每日播客 2026-12-26，共 1 期。\n📖读摘要｜高能量：Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:04:04 第二部分 · 详细版 1：高能量",
   "pub_ts": 1798246800.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-26/bidclub-2026-12-26.mp3"
+ },
+ {
+  "date": "2026-12-27",
+  "guid": "bidclub-2026-12-27-bidclub-2026-12-27.mp3",
+  "title": "BidClub 12月27日 · 1期",
+  "size": 95790768,
+  "duration": 11961.618844,
+  "description": "BidClub 每日播客 2026-12-27，共 1 期。\n🎧听原文｜屠龙之术：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:05:11 第二部分 · 详细版 1：屠龙之术\n0:53:16 第三部分 · 原文：屠龙之术\n0:53:32 原文：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台",
+  "pub_ts": 1798333200.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-27/bidclub-2026-12-27.mp3"
  }
 ]
