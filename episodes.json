@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "guid": "bidclub-2026-11-23-bidclub-2026-11-23.mp3",
-  "title": "BidClub 11月23日 · 1期",
-  "size": 19305168,
-  "duration": 2410.488095,
-  "description": "BidClub 每日播客 2026-11-23，共 1 期。\n📖读摘要｜硅谷101：E259｜机械神教与反人性策略：华尔街量化巨头的AI之路\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:04:14 第二部分 · 详细版 1：硅谷101",
-  "pub_ts": 1795395600.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-23/bidclub-2026-11-23.mp3"
- },
- {
   "date": "2026-11-25",
   "guid": "bidclub-2026-11-25-bidclub-2026-11-25.mp3",
   "title": "BidClub 11月25日 · 4期",
@@ -138,5 +128,15 @@
   "description": "BidClub 每日播客 2026-12-27，共 1 期。\n🎧听原文｜屠龙之术：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:05:11 第二部分 · 详细版 1：屠龙之术\n0:53:16 第三部分 · 原文：屠龙之术\n0:53:32 原文：小龙虾才一岁，AI泡沫已经破了？——一期打了两次补丁的大内串台",
   "pub_ts": 1798333200.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-27/bidclub-2026-12-27.mp3"
+ },
+ {
+  "date": "2026-12-28",
+  "guid": "bidclub-2026-12-28-bidclub-2026-12-28.mp3",
+  "title": "BidClub 12月28日 · 1期",
+  "size": 7290535,
+  "duration": 910.144059,
+  "description": "BidClub 每日播客 2026-12-28，共 1 期。\n🎧听原文｜SemiAnalysis：2027年展望——资金成为新的瓶颈。谁来为AI买单？（年终特辑：客户视角）\n原文未获取：2027年展望——资金成为新的瓶颈。谁来为AI买单？（年终特辑：客户视角）\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:03:56 第二部分 · 详细版 1：SemiAnalysis\n0:14:54 第三部分 · 原文未获取：SemiAnalysis",
+  "pub_ts": 1798419600.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-28/bidclub-2026-12-28.mp3"
  }
 ]
