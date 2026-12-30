@@ -13,7 +13,34 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:type>episodic</itunes:type>
-  <lastBuildDate>Mon, 28 Dec 2026 01:01:39 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:18:05 -0000</lastBuildDate>
+  <item>
+    <title>BidClub 12月30日 · 2期</title>
+    <guid isPermaLink="false">bidclub-2026-12-30-bidclub-2026-12-30.mp3</guid>
+    <pubDate>Wed, 30 Dec 2026 01:00:00 -0000</pubDate>
+    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-30/bidclub-2026-12-30.mp3" length="19363669" type="audio/mpeg"/>
+    <itunes:duration>2417</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <description><![CDATA[BidClub 每日播客 2026-12-30，共 2 期。
+📖读摘要｜The Cognitive Revolution：不必信任，只需验证：与 Lucid Computing 的 Kristian Rönn 谈美中发展节奏协定所需技术
+📖读摘要｜十字路口Crossing：2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事
+
+章节：
+0:00:00 开场
+0:00:16 第一部分 · 简洁版摘要
+0:07:32 第二部分 · 详细版 1：The Cognitive Revolution
+0:29:57 第二部分 · 详细版 2：十字路口Crossing]]></description>
+    <itunes:summary><![CDATA[BidClub 每日播客 2026-12-30，共 2 期。
+📖读摘要｜The Cognitive Revolution：不必信任，只需验证：与 Lucid Computing 的 Kristian Rönn 谈美中发展节奏协定所需技术
+📖读摘要｜十字路口Crossing：2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事
+
+章节：
+0:00:00 开场
+0:00:16 第一部分 · 简洁版摘要
+0:07:32 第二部分 · 详细版 1：The Cognitive Revolution
+0:29:57 第二部分 · 详细版 2：十字路口Crossing]]></itunes:summary>
+  </item>
   <item>
     <title>BidClub 12月28日 · 1期</title>
     <guid isPermaLink="false">bidclub-2026-12-28-bidclub-2026-12-28.mp3</guid>
@@ -368,41 +395,6 @@
 0:04:36 第二部分 · 详细版 1：硅谷101
 0:20:43 第三部分 · 原文：硅谷101
 0:20:59 原文：E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场]]></itunes:summary>
-  </item>
-  <item>
-    <title>BidClub 11月25日 · 4期</title>
-    <guid isPermaLink="false">bidclub-2026-11-25-bidclub-2026-11-25.mp3</guid>
-    <pubDate>Wed, 25 Nov 2026 01:00:00 -0000</pubDate>
-    <enclosure url="https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-25/bidclub-2026-11-25.mp3" length="34023770" type="audio/mpeg"/>
-    <itunes:duration>4248</itunes:duration>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:episodeType>full</itunes:episodeType>
-    <description><![CDATA[BidClub 每日播客 2026-11-25，共 4 期。
-📖读摘要｜Invest Like the Best：这是网络安全的黑暗时代
-📖读摘要｜Moonshots：特朗普请回 Jensen，OpenAI 提出 AI 限速方案，AI 通过镜像测试 | EP #315
-📖读摘要｜Empire：Google将华尔街带上链的计划 | Rich Widmann
-📖读摘要｜Hard Fork：Trump为何让Jensen Huang重新执掌Nvidia | Hard Fork
-
-章节：
-0:00:00 开场
-0:00:16 第一部分 · 简洁版摘要
-0:13:13 第二部分 · 详细版 1：Invest Like the Best
-0:30:37 第二部分 · 详细版 2：Moonshots
-0:46:46 第二部分 · 详细版 3：Empire
-1:03:23 第二部分 · 详细版 4：Hard Fork]]></description>
-    <itunes:summary><![CDATA[BidClub 每日播客 2026-11-25，共 4 期。
-📖读摘要｜Invest Like the Best：这是网络安全的黑暗时代
-📖读摘要｜Moonshots：特朗普请回 Jensen，OpenAI 提出 AI 限速方案，AI 通过镜像测试 | EP #315
-📖读摘要｜Empire：Google将华尔街带上链的计划 | Rich Widmann
-📖读摘要｜Hard Fork：Trump为何让Jensen Huang重新执掌Nvidia | Hard Fork
-
-章节：
-0:00:00 开场
-0:00:16 第一部分 · 简洁版摘要
-0:13:13 第二部分 · 详细版 1：Invest Like the Best
-0:30:37 第二部分 · 详细版 2：Moonshots
-0:46:46 第二部分 · 详细版 3：Empire
-1:03:23 第二部分 · 详细版 4：Hard Fork]]></itunes:summary>
   </item>
 </channel>
 </rss>
