@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "guid": "bidclub-2026-11-26-bidclub-2026-11-26.mp3",
-  "title": "BidClub 11月26日 · 1期",
-  "size": 51617058,
-  "duration": 6445.404807,
-  "description": "BidClub 每日播客 2026-11-26，共 1 期。\n🎧听原文｜硅谷101：E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场\n\n章节：\n0:00:00 开场\n0:00:19 第一部分 · 简洁版摘要\n0:04:36 第二部分 · 详细版 1：硅谷101\n0:20:43 第三部分 · 原文：硅谷101\n0:20:59 原文：E260｜黄仁勋归来之际，深聊英伟达、CoreWeave和算力信用市场",
-  "pub_ts": 1795654800.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-26/bidclub-2026-11-26.mp3"
- },
- {
   "date": "2026-11-27",
   "guid": "bidclub-2026-11-27-bidclub-2026-11-27.mp3",
   "title": "BidClub 11月27日 · 3期",
@@ -138,5 +128,35 @@
   "description": "BidClub 每日播客 2026-12-30，共 2 期。\n📖读摘要｜The Cognitive Revolution：不必信任，只需验证：与 Lucid Computing 的 Kristian Rönn 谈美中发展节奏协定所需技术\n📖读摘要｜十字路口Crossing：2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:07:32 第二部分 · 详细版 1：The Cognitive Revolution\n0:29:57 第二部分 · 详细版 2：十字路口Crossing",
   "pub_ts": 1798592400.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-30/bidclub-2026-12-30.mp3"
+ },
+ {
+  "date": "2026-12-31",
+  "guid": "bidclub-2026-12-31-bidclub-2026-12-31.mp3",
+  "title": "BidClub 12月31日 · 4期（摘要）",
+  "size": 61310773,
+  "duration": 7655.904331,
+  "description": "BidClub 每日播客 2026-12-31，共 4 期。\n🎧听原文｜张小珺Jùn｜商业访谈录：162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人\n🎧听原文｜SemiAnalysis：2027年展望：Anthropic市值突破2万亿美元，还能再翻倍吗？（年终特别篇：模型、资金与内存）\n📖读摘要｜All-In：All-In 2026年度「最佳好友奖」及对美国轰炸古巴的反应\n📖读摘要｜The Cognitive Revolution：AI:AM：2026年会是最后一个正常年份吗？METR谈Anthropic、智能体婚礼、新数学与Token税\n\n章节：\n0:00:00 开场\n0:00:20 第一部分 · 简洁版摘要\n0:17:57 第二部分 · 详细版 1：张小珺Jùn｜商业访谈录\n1:11:19 第二部分 · 详细版 2：SemiAnalysis\n1:22:52 第二部分 · 详细版 3：All-In\n1:42:47 第二部分 · 详细版 4：The Cognitive Revolution",
+  "pub_ts": 1798678800.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-31/bidclub-2026-12-31.mp3"
+ },
+ {
+  "date": "2026-12-31",
+  "guid": "bidclub-2026-12-31-bidclub-2026-12-31-orig1.mp3",
+  "title": "BidClub 12月31日 原文 · 张小珺Jùn｜商业访谈录",
+  "size": 72901920,
+  "duration": 9103.387188,
+  "description": "原文：张小珺Jùn｜商业访谈录：162. 2026-2027跨年对谈：和Freda聊智能通缩、大模型一统江湖、投资的优美、VC二级化和AI时代古希腊人\n\n章节：\n0:00:00 介绍\n0:00:22 原文",
+  "pub_ts": 1798678740.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-31/bidclub-2026-12-31-orig1.mp3"
+ },
+ {
+  "date": "2026-12-31",
+  "guid": "bidclub-2026-12-31-bidclub-2026-12-31-orig2.mp3",
+  "title": "BidClub 12月31日 原文 · SemiAnalysis",
+  "size": 21289034,
+  "duration": 2658.228866,
+  "description": "原文：SemiAnalysis：2027年展望：Anthropic市值突破2万亿美元，还能再翻倍吗？（年终特别篇：模型、资金与内存）\n\n章节：\n0:00:00 介绍\n0:00:16 原文",
+  "pub_ts": 1798678680.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-12-31/bidclub-2026-12-31-orig2.mp3"
  }
 ]
