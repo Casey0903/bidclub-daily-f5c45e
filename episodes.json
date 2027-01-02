@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "guid": "bidclub-2026-11-28-bidclub-2026-11-28.mp3",
-  "title": "BidClub 11月28日 · 2期",
-  "size": 16574542,
-  "duration": 2069.488118,
-  "description": "BidClub 每日播客 2026-11-28，共 2 期。\n📖读摘要｜Dwarkesh Podcast：一场关于 AI 领域正在发生什么的坦诚对话\n📖读摘要｜Latent Space：AI训练数据市场内幕——Gabe Greenberg（G2i）\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:06:35 第二部分 · 详细版 1：Dwarkesh Podcast\n0:26:11 第二部分 · 详细版 2：Latent Space",
-  "pub_ts": 1795827600.0,
-  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2026-11-28/bidclub-2026-11-28.mp3"
- },
- {
   "date": "2026-11-29",
   "guid": "bidclub-2026-11-29-bidclub-2026-11-29.mp3",
   "title": "BidClub 11月29日 · 0期",
@@ -158,5 +148,15 @@
   "description": "BidClub 每日播客 2027-01-01，共 1 期。\n📖读摘要｜Sourcery：Ray Dalio、Elad Gil、Brian Armstrong、Alfred Lin、Brett Adcock 等另外7位谈超级智能\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:03:35 第二部分 · 详细版 1：Sourcery",
   "pub_ts": 1798765200.0,
   "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2027-01-01/bidclub-2027-01-01.mp3"
+ },
+ {
+  "date": "2027-01-02",
+  "guid": "bidclub-2027-01-02-bidclub-2027-01-02.mp3",
+  "title": "BidClub 1月2日 · 1期",
+  "size": 13593706,
+  "duration": 1697.2561,
+  "description": "BidClub 每日播客 2027-01-02，共 1 期。\n📖读摘要｜Delphi Digital：2027年，AI会吞噬加密货币吗？\n\n章节：\n0:00:00 开场\n0:00:16 第一部分 · 简洁版摘要\n0:04:48 第二部分 · 详细版 1：Delphi Digital",
+  "pub_ts": 1798851600.0,
+  "url": "https://github.com/Casey0903/bidclub-daily-f5c45e/releases/download/ep-2027-01-02/bidclub-2027-01-02.mp3"
  }
 ]
